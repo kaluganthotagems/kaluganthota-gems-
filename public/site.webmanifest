@@ -1,0 +1,17 @@
+{
+  "name": "Kaluganthota Gems — Sri Lankan Gems & Wholesale Sapphires",
+  "short_name": "Kaluganthota Gems",
+  "description": "Natural Ceylon sapphires, Padparadscha, rough parcels, wholesale price list, and NGJA-compliant gemstone export to Europe and worldwide.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#F7F8FA",
+  "theme_color": "#1D4ED8",
+  "lang": "en",
+  "icons": [
+    {
+      "src": "/assets/kaluganthota-logo-hd.jpg",
+      "sizes": "1024x1024",
+      "type": "image/jpeg"
+    }
+  ]
+}
